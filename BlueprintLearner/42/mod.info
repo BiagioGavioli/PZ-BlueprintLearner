@@ -1,0 +1,6 @@
+name=Blueprint Learner
+id=BlueprintLearner
+description=Esamina e studia qualsiasi muro, pavimento, recinzione, insegna o decorazione del mondo (vanilla e mappe moddate), deduce automaticamente materiali e skill dagli sprite e permette di costruirli o scambiarli su carta in Singleplayer e Multiplayer.
+author=BlueprintLearner
+modversion=1.0.0
+versionMin=42.0.0

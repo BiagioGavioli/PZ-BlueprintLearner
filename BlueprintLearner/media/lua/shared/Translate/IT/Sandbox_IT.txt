@@ -1,0 +1,21 @@
+Sandbox_IT = {
+    Sandbox_BlueprintLearner = "Blueprint Learner (Progetti Strutture)",
+
+    Sandbox_BlueprintLearner_RequirePaperAndPen = "Richiede carta e penna per studiare",
+    Sandbox_BlueprintLearner_RequirePaperAndPen_tooltip = "Se attivo, il giocatore deve avere almeno un foglio o quaderno e una penna o matita in inventario per studiare una struttura.",
+
+    Sandbox_BlueprintLearner_MaterialMultiplier = "Moltiplicatore materiali richiesti",
+    Sandbox_BlueprintLearner_MaterialMultiplier_tooltip = "Scala la quantita' di materiali richiesti per costruire i progetti imparati (1.0 = costo standard).",
+
+    Sandbox_BlueprintLearner_AllowTradingBlueprints = "Permetti scambio progetti su carta",
+    Sandbox_BlueprintLearner_AllowTradingBlueprints_tooltip = "Se attivo, permette ai giocatori di trascrivere i progetti imparati su un foglio di carta per condividerli con altri giocatori.",
+
+    Sandbox_BlueprintLearner_AdminKnowAllRecipes = "Admin/SP: Conosci tutti gli schemi",
+    Sandbox_BlueprintLearner_AdminKnowAllRecipes_tooltip = "Se attivo (in Singleplayer o per gli Admin in Multiplayer), permette di visualizzare e costruire qualsiasi struttura anche senza averla studiata prima e abilita l'opzione di copia immediata nel menu contestuale.",
+
+    Sandbox_BlueprintLearner_AdminNoMaterialsRequired = "Admin/SP: Nessun materiale richiesto",
+    Sandbox_BlueprintLearner_AdminNoMaterialsRequired_tooltip = "Se attivo (in Singleplayer o per gli Admin in Multiplayer), ignora completamente i materiali richiesti e non consuma oggetti durante la costruzione.",
+
+    Sandbox_BlueprintLearner_AdminIgnoreSkillRequirement = "Admin/SP: Ignora requisiti di Skill",
+    Sandbox_BlueprintLearner_AdminIgnoreSkillRequirement_tooltip = "Se attivo (in Singleplayer o per gli Admin in Multiplayer), permette di costruire qualsiasi struttura anche con livello di skill a 0.",
+}

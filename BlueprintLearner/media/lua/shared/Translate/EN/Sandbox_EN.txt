@@ -1,0 +1,21 @@
+Sandbox_EN = {
+    Sandbox_BlueprintLearner = "Blueprint Learner",
+
+    Sandbox_BlueprintLearner_RequirePaperAndPen = "Require Paper and Pen to Study",
+    Sandbox_BlueprintLearner_RequirePaperAndPen_tooltip = "If enabled, players must carry paper/notebook and a pen/pencil in their inventory to study world structures.",
+
+    Sandbox_BlueprintLearner_MaterialMultiplier = "Material Cost Multiplier",
+    Sandbox_BlueprintLearner_MaterialMultiplier_tooltip = "Scales the material quantities required to build learned structures (1.0 = default cost).",
+
+    Sandbox_BlueprintLearner_AllowTradingBlueprints = "Allow Trading Blueprints on Paper",
+    Sandbox_BlueprintLearner_AllowTradingBlueprints_tooltip = "If enabled, players can transcribe learned blueprints onto a sheet of paper to trade and share with other players.",
+
+    Sandbox_BlueprintLearner_AdminKnowAllRecipes = "Admin/SP: Know All Blueprints",
+    Sandbox_BlueprintLearner_AdminKnowAllRecipes_tooltip = "If enabled (in Singleplayer, or for Admins/Moderators in Multiplayer), allows browsing and building any structure without studying it first and enables instant copy-build from world objects.",
+
+    Sandbox_BlueprintLearner_AdminNoMaterialsRequired = "Admin/SP: No Materials Required",
+    Sandbox_BlueprintLearner_AdminNoMaterialsRequired_tooltip = "If enabled (in Singleplayer, or for Admins/Moderators in Multiplayer), bypasses all material checks and does not consume any items when building.",
+
+    Sandbox_BlueprintLearner_AdminIgnoreSkillRequirement = "Admin/SP: Ignore Skill Requirements",
+    Sandbox_BlueprintLearner_AdminIgnoreSkillRequirement_tooltip = "If enabled (in Singleplayer, or for Admins/Moderators in Multiplayer), allows building any structure even at skill level 0.",
+}

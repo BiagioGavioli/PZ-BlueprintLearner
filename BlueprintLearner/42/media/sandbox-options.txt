@@ -1,0 +1,51 @@
+VERSION = 1,
+
+option BlueprintLearner.RequirePaperAndPen
+{
+    type = boolean,
+    default = true,
+    page = BlueprintLearner,
+    translation = BlueprintLearner_RequirePaperAndPen,
+}
+
+option BlueprintLearner.MaterialMultiplier
+{
+    type = double,
+    min = 0.1,
+    max = 5.0,
+    default = 1.0,
+    page = BlueprintLearner,
+    translation = BlueprintLearner_MaterialMultiplier,
+}
+
+option BlueprintLearner.AllowTradingBlueprints
+{
+    type = boolean,
+    default = true,
+    page = BlueprintLearner,
+    translation = BlueprintLearner_AllowTradingBlueprints,
+}
+
+option BlueprintLearner.AdminKnowAllRecipes
+{
+    type = boolean,
+    default = false,
+    page = BlueprintLearner,
+    translation = BlueprintLearner_AdminKnowAllRecipes,
+}
+
+option BlueprintLearner.AdminNoMaterialsRequired
+{
+    type = boolean,
+    default = false,
+    page = BlueprintLearner,
+    translation = BlueprintLearner_AdminNoMaterialsRequired,
+}
+
+option BlueprintLearner.AdminIgnoreSkillRequirement
+{
+    type = boolean,
+    default = false,
+    page = BlueprintLearner,
+    translation = BlueprintLearner_AdminIgnoreSkillRequirement,
+}
